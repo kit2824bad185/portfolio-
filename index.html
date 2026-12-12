@@ -1,0 +1,1226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yashwanth S | AI &amp; Data Science | Full Stack Developer</title>
+  
+  <!-- SEO & Meta -->
+  <meta name="description" content="Portfolio of Yashwanth S - B.Tech Artificial Intelligence & Data Science undergraduate at KIT Coimbatore. C/C++ Intern, MERN Stack Developer, and Competitive Programmer with 1100+ DSA problems solved.">
+  <meta name="keywords" content="Yashwanth S, Artificial Intelligence, Data Science, MERN Stack, Competitive Programming, LeetCode, CodeChef, KIT Coimbatore">
+  <meta name="author" content="Yashwanth S">
+  
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Scroll Progress Indicator -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-brand" aria-label="Yashwanth S Home">
+        <div class="brand-mark">YS</div>
+        <div class="brand-text">
+          <span class="brand-name">Yashwanth S</span>
+          <span class="brand-role">
+            <span class="status-dot"></span>
+            AI &amp; Data Science
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#competitive" class="nav-link">Competitive</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Nav Actions -->
+      <div class="nav-actions">
+        <a href="Yashwanth%20S%20Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="nav-resume-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Resume PDF
+        </a>
+        <a href="#contact" class="btn btn-primary">Get In Touch</a>
+        
+        <button class="nav-mobile-toggle" id="mobile-toggle-btn" aria-label="Toggle Navigation Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="drawer-overlay" id="drawer-overlay"></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation">
+    <div>
+      <div class="drawer-header">
+        <div class="nav-brand">
+          <div class="brand-mark">YS</div>
+          <div class="brand-text">
+            <span class="brand-name">Yashwanth S</span>
+            <span class="brand-role">AI &amp; Data Science</span>
+          </div>
+        </div>
+        <button class="drawer-close" id="drawer-close-btn" aria-label="Close menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <ul class="drawer-links">
+        <li><a href="#about" class="drawer-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg> About</a></li>
+        <li><a href="#experience" class="drawer-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg> Experience</a></li>
+        <li><a href="#projects" class="drawer-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg> Projects</a></li>
+        <li><a href="#competitive" class="drawer-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg> Competitive Stats</a></li>
+        <li><a href="#skills" class="drawer-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg> Skills</a></li>
+        <li><a href="#certifications" class="drawer-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15l-2 5l4 -2l4 2l-2 -5"/><circle cx="12" cy="9" r="6"/></svg> Certifications</a></li>
+        <li><a href="#contact" class="drawer-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> Contact</a></li>
+      </ul>
+    </div>
+    <div class="drawer-actions">
+      <a href="Yashwanth%20S%20Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        Download Resume
+      </a>
+      <a href="#contact" class="btn btn-primary drawer-link-cta">Connect Directly</a>
+    </div>
+  </aside>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <canvas id="hero-canvas"></canvas>
+    
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <!-- Eyebrow Badge -->
+        <div class="badge-tag">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+          KIT Coimbatore &bull; B.Tech AI &amp; Data Science (2024–2028)
+        </div>
+
+        <h1 class="hero-title">
+          Building Software &amp; AI Systems &mdash; <span class="name-highlight">Yashwanth S</span>
+        </h1>
+
+        <!-- Typing Animation -->
+        <div class="role-typing-wrapper">
+          <span class="role-static">Focus:</span>
+          <span class="role-typed-text font-mono" id="role-typewriter">AI &amp; Data Science</span>
+        </div>
+
+        <p class="hero-description">
+          Second-year B.Tech Artificial Intelligence &amp; Data Science undergraduate at KIT Coimbatore. Experienced in C/C++ programming through Cognifyz Technologies, full-stack MERN applications, Hybrid RAG + Multi-Agent AI development, and competitive programming across 1100+ DSA problems.
+        </p>
+
+        <div class="hero-location-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Tirupur &bull; Coimbatore, Tamil Nadu, India</span>
+          <span class="location-sep">&bull;</span>
+          <span class="font-mono">kit28.24bad185@gmail.com</span>
+        </div>
+
+        <!-- Hero Buttons -->
+        <div class="hero-cta-group">
+          <a href="#projects" class="btn btn-primary">
+            Explore Projects
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="#competitive" class="btn btn-secondary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            Competitive Profiles
+          </a>
+          <a href="Yashwanth%20S%20Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+            Resume
+          </a>
+        </div>
+
+        <!-- 4-Platform Verified Links from Resume -->
+        <div class="social-ribbon">
+          <div class="social-ribbon-label">Developer Profiles</div>
+          <div class="social-pills-row">
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/yashwanth-s-95532732a" target="_blank" rel="noopener noreferrer" class="social-pill" id="link-linkedin">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              <span>LinkedIn</span>
+            </a>
+
+            <!-- GitHub -->
+            <a href="https://github.com/kit2824bad185" target="_blank" rel="noopener noreferrer" class="social-pill" id="link-github">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              <span>GitHub</span>
+            </a>
+
+            <!-- LeetCode -->
+            <a href="https://leetcode.com/u/YASHWANTH__02S/" target="_blank" rel="noopener noreferrer" class="social-pill" id="link-leetcode">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg>
+              <span>LeetCode</span>
+            </a>
+
+            <!-- CodeChef -->
+            <a href="https://www.codechef.com/users/kit28ada185" target="_blank" rel="noopener noreferrer" class="social-pill" id="link-codechef">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <span>CodeChef</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Interactive Showcase with Portrait -->
+      <div class="hero-card-wrapper">
+        <div class="hero-showcase-card">
+          <!-- Portrait Container (Non-overlapping clean vertical layout) -->
+          <div class="hero-portrait-container">
+            <div class="hero-portrait-ring">
+              <div class="hero-portrait-glow" aria-hidden="true"></div>
+              <img src="profile.jpg" alt="Yashwanth S - B.Tech AI &amp; Data Science Student" class="hero-portrait-img">
+            </div>
+
+            <div class="hero-portrait-badges">
+              <div class="hero-inline-badge">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                <span>B.Tech AI &amp; DS &bull; KIT</span>
+              </div>
+              <div class="hero-inline-badge">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                <span class="font-mono">1100+ DSA</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Resume Key Metrics Grid -->
+          <div class="hero-stats-grid">
+            <div class="stat-box">
+              <div class="stat-num font-mono" data-target="1100" data-plus="true">1100+</div>
+              <div class="stat-label">DSA Problems Solved</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num font-mono" data-target="100" data-plus="true">100+</div>
+              <div class="stat-label">DSA Contests Attended</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num font-mono" data-target="8.11" data-decimal="true">8.11</div>
+              <div class="stat-label">Current CGPA / 10.0</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num font-mono" data-target="12">12</div>
+              <div class="stat-label">Certifications &amp; Courses</div>
+            </div>
+          </div>
+
+          <!-- Featured Flagship Project Note -->
+          <div class="hero-card-featured">
+            <div class="featured-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div class="featured-text">
+              <h4>VentureGuard AI</h4>
+              <p>Hybrid RAG + Multi-Agent AI Business Risk Investigator</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Focus Pillars -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+          Profile Overview
+        </div>
+        <h2 class="section-title">About <span>Me</span></h2>
+        <p class="section-desc">
+          Building practical solutions across Artificial Intelligence, Full Stack Web Development, and Data Structures &amp; Algorithms.
+        </p>
+      </div>
+
+      <!-- Profile Presentation -->
+      <div class="about-profile-card reveal">
+        <div class="about-portrait-frame">
+          <img src="profile.jpg" alt="Yashwanth S Portrait" class="about-portrait-img">
+          <div class="portrait-badge">
+            <span class="status-dot"></span>
+            Second Year &bull; 2024–2028
+          </div>
+        </div>
+        <div class="about-profile-details">
+          <div class="about-tag">B.Tech Artificial Intelligence &amp; Data Science &bull; KIT Coimbatore</div>
+          <h3 class="about-profile-name">Yashwanth S</h3>
+          <p class="about-profile-bio">
+            Second-year B.Tech Artificial Intelligence &amp; Data Science undergraduate at KIT - Kalaignarkarunanidhi Institute of Technology, Coimbatore. Gained hands-on C/C++ programming experience at Cognifyz Technologies, built full-stack MERN applications, developed VentureGuard AI using Hybrid RAG + Multi-Agent AI, and solved 1100+ DSA problems across 100+ contests on LeetCode and CodeChef.
+          </p>
+          <div class="about-meta-grid">
+            <div class="about-meta-item">
+              <span class="about-meta-label">Location</span>
+              <span class="about-meta-val">Tirupur / Coimbatore, India</span>
+            </div>
+            <div class="about-meta-item">
+              <span class="about-meta-label">Current CGPA</span>
+              <span class="about-meta-val font-mono">8.11 / 10.0</span>
+            </div>
+            <div class="about-meta-item">
+              <span class="about-meta-label">NPTEL Java (2026)</span>
+              <span class="about-meta-val">Elite + Gold</span>
+            </div>
+            <div class="about-meta-item">
+              <span class="about-meta-label">Core Languages</span>
+              <span class="about-meta-val font-mono">C, C++, Java, Python, JS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="focus-grid">
+        <!-- Pillar 1 -->
+        <div class="focus-card reveal">
+          <div class="focus-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 0 1 10 10c0 5.5-4.5 10-10 10S2 17.5 2 12a10 10 0 0 1 10-10z"/><path d="m10 15 5-3-5-3v6z"/></svg>
+          </div>
+          <h3 class="focus-title">AI &amp; Data Science</h3>
+          <p class="focus-text">
+            Developing AI-powered risk analysis and decision-support systems using Hybrid RAG, Multi-Agent AI, Machine Learning, and Data Analytics.
+          </p>
+          <div class="focus-pills">
+            <span class="focus-pill">Hybrid RAG</span>
+            <span class="focus-pill">Multi-Agent AI</span>
+            <span class="focus-pill">ML Engineering</span>
+            <span class="focus-pill">Data Analytics</span>
+          </div>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="focus-card reveal">
+          <div class="focus-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <h3 class="focus-title">Full Stack Web Development</h3>
+          <p class="focus-text">
+            Building web-based platforms with the MERN stack, featuring role-based access control, real-time tracking, and automated reporting.
+          </p>
+          <div class="focus-pills">
+            <span class="focus-pill">MERN Stack</span>
+            <span class="focus-pill">HTML / CSS</span>
+            <span class="focus-pill">JavaScript</span>
+            <span class="focus-pill">DBMS</span>
+          </div>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="focus-card reveal">
+          <div class="focus-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </div>
+          <h3 class="focus-title">Algorithmic Problem Solving</h3>
+          <p class="focus-text">
+            Active contest participant with 1100+ problems solved and 100+ DSA contests attended across LeetCode and CodeChef using C, C++, Java, and Python.
+          </p>
+          <div class="focus-pills">
+            <span class="focus-pill">1100+ Solved</span>
+            <span class="focus-pill">100+ Contests</span>
+            <span class="focus-pill">DSA</span>
+            <span class="focus-pill">Java [Elite + Gold]</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience & Education Timeline -->
+  <section class="section alt-bg" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Education &amp; Experience
+        </div>
+        <h2 class="section-title">Experience &amp; <span>Education</span></h2>
+        <p class="section-desc">
+          Internship experience and academic background directly from my curriculum vitae.
+        </p>
+      </div>
+
+      <div class="exp-edu-stack">
+        <!-- Experience Box Section -->
+        <div class="exp-edu-group">
+          <div class="timeline-column-header">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            <h3>Experience</h3>
+          </div>
+
+          <div class="exp-box-card reveal">
+            <div class="exp-box-meta">
+              <span class="timeline-date-badge font-mono">Feb 2026 &bull; Online</span>
+              <h4 class="timeline-role-title">C/C++ Programming Intern</h4>
+              <div class="timeline-org">Cognifyz Technologies &bull; India</div>
+            </div>
+            <ul class="timeline-bullet-list exp-box-bullets">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Gained hands-on experience in C/C++ programming by completing assigned technical tasks while following coding standards, originality guidelines, and submission timelines.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Developed problem-solving skills and improved understanding of core programming concepts through practical implementation.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Education Box Grid Section -->
+        <div class="exp-edu-group">
+          <div class="timeline-column-header">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            <h3>Education</h3>
+          </div>
+
+          <div class="edu-stack">
+            <!-- Primary Degree: Full-width balanced box -->
+            <div class="edu-featured-card reveal">
+              <div class="edu-featured-meta">
+                <span class="timeline-date-badge font-mono">2024 – 2028 &bull; Current CGPA: 8.11 / 10.0</span>
+                <h4 class="timeline-role-title">B.Tech Artificial Intelligence &amp; Data Science</h4>
+                <div class="timeline-org">KIT - Kalaignarkarunanidhi Institute of Technology &bull; Coimbatore - Tamilnadu, India</div>
+                <p class="timeline-note" style="margin-bottom: 0;">Second Year Undergraduate</p>
+              </div>
+              <div class="edu-featured-coursework">
+                <div class="edu-coursework-heading">Relevant Coursework</div>
+                <div class="coursework-pills">
+                  <span class="coursework-pill">Machine Learning</span>
+                  <span class="coursework-pill">Data Structures &amp; Algorithms (DSA)</span>
+                  <span class="coursework-pill">Data Analytics</span>
+                  <span class="coursework-pill">Database Management Systems</span>
+                  <span class="coursework-pill">Full Stack Development</span>
+                  <span class="coursework-pill">Computer Networks</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Secondary Education: Equal 2-column balanced boxes -->
+            <div class="edu-secondary-grid">
+              <!-- HSC School -->
+              <div class="edu-box-card reveal">
+                <div class="edu-box-top">
+                  <span class="timeline-date-badge font-mono">2023 – 2024</span>
+                  <h4 class="timeline-role-title">Higher Secondary (HSC)</h4>
+                  <div class="timeline-org">Sakthi Vigneswara Kalvi Nilayam Higher Secondary School &bull; Tirupur</div>
+                  <p class="timeline-note">Tamil Nadu State Board &bull; Science Stream</p>
+                  <div class="coursework-pills" style="margin-top: 10px;">
+                    <span class="coursework-pill">Physics</span>
+                    <span class="coursework-pill">Chemistry</span>
+                    <span class="coursework-pill">Mathematics</span>
+                    <span class="coursework-pill">Computer Science</span>
+                  </div>
+                </div>
+                <div class="edu-score-footer">
+                  <span class="edu-score-label">Percentage</span>
+                  <span class="edu-score-val font-mono">87.8%</span>
+                </div>
+              </div>
+
+              <!-- SSLC School -->
+              <div class="edu-box-card reveal">
+                <div class="edu-box-top">
+                  <span class="timeline-date-badge font-mono">2021 – 2022</span>
+                  <h4 class="timeline-role-title">Secondary School (SSLC)</h4>
+                  <div class="timeline-org">Sakthi Vigneswara Kalvi Nilayam Higher Secondary School &bull; Tirupur</div>
+                  <p class="timeline-note">Tamil Nadu State Board &bull; Secondary Education</p>
+                  <div class="coursework-pills" style="margin-top: 10px;">
+                    <span class="coursework-pill">Mathematics</span>
+                    <span class="coursework-pill">Science</span>
+                    <span class="coursework-pill">Social Science</span>
+                    <span class="coursework-pill">English</span>
+                  </div>
+                </div>
+                <div class="edu-score-footer">
+                  <span class="edu-score-label">Percentage</span>
+                  <span class="edu-score-val font-mono">83.8%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Showcase -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          Projects
+        </div>
+        <h2 class="section-title">Featured <span>Projects</span></h2>
+        <p class="section-desc">
+          Projects built using Hybrid RAG + Multi-Agent AI and the MERN Stack.
+        </p>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">All Projects (3)</button>
+        <button class="filter-btn" data-filter="ai">AI &amp; Data Science</button>
+        <button class="filter-btn" data-filter="fullstack">MERN Stack</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid">
+        
+        <!-- Project 1: VentureGuard AI -->
+        <article class="project-card reveal" data-category="ai">
+          <div class="project-banner">
+            <div class="project-banner-pattern"></div>
+            <div class="project-flag-pill">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              AI &amp; Risk Analysis
+            </div>
+            <div class="project-hero-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-category">Hybrid RAG &bull; Multi-Agent AI</span>
+            <h3 class="project-title">VentureGuard AI — Business Risk &amp; Loss Investigator</h3>
+            <p class="project-desc">
+              AI-powered business risk analysis platform evaluating business ideas across financial, product, location, entrepreneur, and environmental factors.
+            </p>
+            <ul class="project-highlights-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Implemented Hybrid RAG + Multi-Agent AI to retrieve historical business evidence and identify potential loss factors.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Generated evidence-backed recommendations with explainable decision support and scenario-based profit analysis.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Built business readiness scoring and PDF reporting to help entrepreneurs make informed investment decisions.</span>
+              </li>
+            </ul>
+            <div class="project-tech-tags">
+              <span class="tech-tag">Hybrid RAG</span>
+              <span class="tech-tag">Multi-Agent AI</span>
+              <span class="tech-tag">Explainable Decision Support</span>
+              <span class="tech-tag">PDF Reporting</span>
+            </div>
+            <div class="project-footer-actions">
+              <button class="btn btn-secondary project-detail-btn" data-project="ventureguard">
+                View Details
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: Managing and Lending Digital Books -->
+        <article class="project-card reveal" data-category="fullstack">
+          <div class="project-banner">
+            <div class="project-banner-pattern"></div>
+            <div class="project-hero-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-category">MERN Stack</span>
+            <h3 class="project-title">Managing and Lending Digital Books</h3>
+            <p class="project-desc">
+              Web-based platform for managing, publishing, and lending digital books with structured role-based workflows across the library ecosystem.
+            </p>
+            <ul class="project-highlights-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Configured role-based access control supporting authors, readers, and admins.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Implemented secure book uploads, reading history tracking, and seamless borrowing functionality.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Added real-time book availability tracking and personalized reading history for efficient digital library management.</span>
+              </li>
+            </ul>
+            <div class="project-tech-tags">
+              <span class="tech-tag">MongoDB</span>
+              <span class="tech-tag">Express.js</span>
+              <span class="tech-tag">React.js</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">Role-Based Access</span>
+            </div>
+            <div class="project-footer-actions">
+              <button class="btn btn-secondary project-detail-btn" data-project="digitalbooks">
+                View Details
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: Attendance Management System -->
+        <article class="project-card reveal" data-category="fullstack">
+          <div class="project-banner">
+            <div class="project-banner-pattern"></div>
+            <div class="project-hero-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-category">MERN Stack</span>
+            <h3 class="project-title">Attendance Management System</h3>
+            <p class="project-desc">
+              Digital system developed for tracking and managing student and employee attendance with real-time reporting and integrated analytics.
+            </p>
+            <ul class="project-highlights-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Automated check-ins to reduce manual errors, providing secure role-based access for admins and users.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Implemented attendance history, automated report generation, and centralized data management features.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Enabled efficient monitoring of attendance records, improving overall administrative workflow.</span>
+              </li>
+            </ul>
+            <div class="project-tech-tags">
+              <span class="tech-tag">MongoDB</span>
+              <span class="tech-tag">Express.js</span>
+              <span class="tech-tag">React.js</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">Reporting &amp; Analytics</span>
+            </div>
+            <div class="project-footer-actions">
+              <button class="btn btn-secondary project-detail-btn" data-project="attendance">
+                View Details
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Competitive Programming Hub -->
+  <section class="section alt-bg" id="competitive">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          Competitive Programming
+        </div>
+        <h2 class="section-title">Competitive <span>Programming</span></h2>
+        <p class="section-desc">
+          Verified competitive programming performance across LeetCode and CodeChef.
+        </p>
+      </div>
+
+      <!-- Global Highlight Banner -->
+      <div class="cp-hero-card reveal">
+        <div class="cp-hero-info">
+          <h3>Global Platform Performance</h3>
+          <p>
+            Consistent problem solving and active participation in Data Structures &amp; Algorithms contests across coding platforms.
+          </p>
+        </div>
+        <div class="cp-stats-triplet">
+          <div class="cp-triplet-item">
+            <span class="cp-triplet-val font-mono" data-target="1100" data-plus="true">1100+</span>
+            <span class="cp-triplet-sub">DSA Problems Solved</span>
+          </div>
+          <div class="cp-triplet-item">
+            <span class="cp-triplet-val font-mono" data-target="100" data-plus="true">100+</span>
+            <span class="cp-triplet-sub">Contests Attended in DSA</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2 Platform Cards (Only LeetCode and CodeChef from Resume) -->
+      <div class="cp-platforms-grid">
+        
+        <!-- LeetCode Card -->
+        <div class="cp-platform-card reveal">
+          <div class="platform-header">
+            <div class="platform-brand">
+              <div class="platform-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <div class="platform-name">
+                <h4>LeetCode</h4>
+                <span class="platform-handle font-mono">@YASHWANTH__02S</span>
+              </div>
+            </div>
+            <a href="https://leetcode.com/u/YASHWANTH__02S/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-compact">
+              Profile
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+          <div class="platform-metric-row">
+            <div class="platform-metric">
+              <div class="platform-metric-title">Max Rating</div>
+              <div class="platform-metric-num font-mono">1474</div>
+            </div>
+            <div class="platform-metric">
+              <div class="platform-metric-title">Solved Problems</div>
+              <div class="platform-metric-num font-mono">437+</div>
+            </div>
+          </div>
+          <ul class="platform-details-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Active contest participant</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Part of 1100+ DSA problems solved</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- CodeChef Card -->
+        <div class="cp-platform-card reveal">
+          <div class="platform-header">
+            <div class="platform-brand">
+              <div class="platform-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <div class="platform-name">
+                <h4>CodeChef</h4>
+                <span class="platform-handle font-mono">@kit28ada185</span>
+              </div>
+            </div>
+            <a href="https://www.codechef.com/users/kit28ada185" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-compact">
+              Profile
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+          <div class="platform-metric-row">
+            <div class="platform-metric">
+              <div class="platform-metric-title">Max Rating</div>
+              <div class="platform-metric-num font-mono">1357</div>
+            </div>
+            <div class="platform-metric">
+              <div class="platform-metric-title">Solved Problems</div>
+              <div class="platform-metric-num font-mono">747+</div>
+            </div>
+          </div>
+          <ul class="platform-details-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Badges: 3</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Division: 4</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Skills -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          Technical Skills
+        </div>
+        <h2 class="section-title">Technical <span>Skills</span></h2>
+        <p class="section-desc">
+          Languages, frameworks, tools, and core computer science areas from my resume and coursework.
+        </p>
+      </div>
+
+      <div class="skills-matrix-grid">
+        
+        <!-- Category 1: Programming Languages -->
+        <div class="skill-category-card reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3 class="skill-cat-title">Programming Languages</h3>
+          </div>
+          <div class="skill-chips-list">
+            <span class="skill-chip font-mono">C</span>
+            <span class="skill-chip font-mono">C++</span>
+            <span class="skill-chip font-mono">Java (NPTEL Elite + Gold)</span>
+            <span class="skill-chip font-mono">Python</span>
+            <span class="skill-chip font-mono">JavaScript</span>
+          </div>
+        </div>
+
+        <!-- Category 2: Web & Full Stack -->
+        <div class="skill-category-card reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <h3 class="skill-cat-title">Web &amp; Full Stack Development</h3>
+          </div>
+          <div class="skill-chips-list">
+            <span class="skill-chip">MERN Stack</span>
+            <span class="skill-chip">MongoDB</span>
+            <span class="skill-chip">Express.js</span>
+            <span class="skill-chip">React.js</span>
+            <span class="skill-chip">Node.js</span>
+            <span class="skill-chip">HTML / CSS</span>
+            <span class="skill-chip">Full Stack Development</span>
+          </div>
+        </div>
+
+        <!-- Category 3: AI & Data Science -->
+        <div class="skill-category-card reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            </div>
+            <h3 class="skill-cat-title">AI, Data &amp; Analytics</h3>
+          </div>
+          <div class="skill-chips-list">
+            <span class="skill-chip">ML Engineering</span>
+            <span class="skill-chip">Machine Learning</span>
+            <span class="skill-chip">Hybrid RAG</span>
+            <span class="skill-chip">Multi-Agent AI</span>
+            <span class="skill-chip">Data Analytics</span>
+            <span class="skill-chip">Data Engineering &amp; Big Data</span>
+          </div>
+        </div>
+
+        <!-- Category 4: Core CS & Tools -->
+        <div class="skill-category-card reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            </div>
+            <h3 class="skill-cat-title">Core CS, Security &amp; Tools</h3>
+          </div>
+          <div class="skill-chips-list">
+            <span class="skill-chip">Data Structures &amp; Algorithms (DSA)</span>
+            <span class="skill-chip">Database Management Systems</span>
+            <span class="skill-chip">Computer Networks</span>
+            <span class="skill-chip">Operating System Basics</span>
+            <span class="skill-chip">IoT &amp; Network Security</span>
+            <span class="skill-chip">GitHub</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications, Achievements & Volunteering -->
+  <section class="section alt-bg" id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+          Certifications &amp; Courses
+        </div>
+        <h2 class="section-title">Certifications &amp; <span>Achievements</span></h2>
+        <p class="section-desc">
+          Completed certifications, courses, hackathon participation, and volunteering listed in my resume.
+        </p>
+      </div>
+
+      <div class="certs-grid">
+        
+        <!-- NPTEL Java -->
+        <div class="cert-card reveal">
+          <div class="cert-top">
+            <div class="cert-badge-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <div>
+              <h4 class="cert-title">Java Programming Language [Elite + Gold]</h4>
+              <div class="cert-issuer">NPTEL &bull; 2026</div>
+            </div>
+          </div>
+          <span class="cert-tag">Elite + Gold</span>
+        </div>
+
+        <!-- Skill India - IoT Security -->
+        <div class="cert-card reveal">
+          <div class="cert-top">
+            <div class="cert-badge-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div>
+              <h4 class="cert-title">IoT Security Analyst</h4>
+              <div class="cert-issuer">Skill India</div>
+            </div>
+          </div>
+          <span class="cert-tag">Certification</span>
+        </div>
+
+        <!-- Skill India - Network Security -->
+        <div class="cert-card reveal">
+          <div class="cert-top">
+            <div class="cert-badge-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+            </div>
+            <div>
+              <h4 class="cert-title">Network Security Engineer</h4>
+              <div class="cert-issuer">Skill India</div>
+            </div>
+          </div>
+          <span class="cert-tag">Certification</span>
+        </div>
+
+        <!-- Skill India - AI Data Engineering -->
+        <div class="cert-card reveal">
+          <div class="cert-top">
+            <div class="cert-badge-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            </div>
+            <div>
+              <h4 class="cert-title">AI - Data Engineering Analyst</h4>
+              <div class="cert-issuer">Skill India</div>
+            </div>
+          </div>
+          <span class="cert-tag">Certification</span>
+        </div>
+
+        <!-- Information Security Analyst -->
+        <div class="cert-card reveal">
+          <div class="cert-top">
+            <div class="cert-badge-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <div>
+              <h4 class="cert-title">Information Security Analyst</h4>
+              <div class="cert-issuer">Certification</div>
+            </div>
+          </div>
+          <span class="cert-tag">Security</span>
+        </div>
+
+        <!-- IT Forensic Analyst -->
+        <div class="cert-card reveal">
+          <div class="cert-top">
+            <div class="cert-badge-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </div>
+            <div>
+              <h4 class="cert-title">IT Forensic Analyst</h4>
+              <div class="cert-issuer">Certification</div>
+            </div>
+          </div>
+          <span class="cert-tag">Forensics</span>
+        </div>
+
+        <!-- Cisco OS Basics -->
+        <div class="cert-card reveal">
+          <div class="cert-top">
+            <div class="cert-badge-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+            </div>
+            <div>
+              <h4 class="cert-title">Operating System Basics</h4>
+              <div class="cert-issuer">Cisco</div>
+            </div>
+          </div>
+          <span class="cert-tag">Course</span>
+        </div>
+
+        <!-- Cisco Python Essentials 1, 2 -->
+        <div class="cert-card reveal">
+          <div class="cert-top">
+            <div class="cert-badge-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <div>
+              <h4 class="cert-title">Python Essentials 1, 2</h4>
+              <div class="cert-issuer">Cisco</div>
+            </div>
+          </div>
+          <span class="cert-tag">Course</span>
+        </div>
+
+        <!-- Guvi Big Data -->
+        <div class="cert-card reveal">
+          <div class="cert-top">
+            <div class="cert-badge-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+            </div>
+            <div>
+              <h4 class="cert-title">Introduction to Data Engineering and Big Data</h4>
+              <div class="cert-issuer">Guvi</div>
+            </div>
+          </div>
+          <span class="cert-tag">Course</span>
+        </div>
+
+        <!-- Coursera AI Essentials -->
+        <div class="cert-card reveal">
+          <div class="cert-top">
+            <div class="cert-badge-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <div>
+              <h4 class="cert-title">AI Essentials</h4>
+              <div class="cert-issuer">Coursera</div>
+            </div>
+          </div>
+          <span class="cert-tag">Course</span>
+        </div>
+
+        <!-- Coursera Responsive Website -->
+        <div class="cert-card reveal">
+          <div class="cert-top">
+            <div class="cert-badge-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <div>
+              <h4 class="cert-title">Responsive Website Basics</h4>
+              <div class="cert-issuer">Coursera</div>
+            </div>
+          </div>
+          <span class="cert-tag">Course</span>
+        </div>
+
+        <!-- Infosys Springboard -->
+        <div class="cert-card reveal">
+          <div class="cert-top">
+            <div class="cert-badge-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <div>
+              <h4 class="cert-title">Basics of Business Communication</h4>
+              <div class="cert-issuer">Infosys Springboard</div>
+            </div>
+          </div>
+          <span class="cert-tag">Course</span>
+        </div>
+
+      </div>
+
+      <!-- Achievements & Volunteering Banner -->
+      <div class="honors-banner reveal">
+        <div class="honor-item">
+          <div class="honor-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <div class="honor-content">
+            <h4>CodeXtreme &ndash; 24-Hour Hackathon</h4>
+            <p>Competed at KIT &ndash; Kalaignar Karunanidhi Institute of Technology, gaining hands-on experience in rapid problem-solving and development.</p>
+          </div>
+        </div>
+
+        <div class="honor-item">
+          <div class="honor-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <div class="honor-content">
+            <h4>MOOC Volunteering</h4>
+            <p>Volunteered and actively participated in MOOC-related activities, supporting learning initiatives and engaging in collaborative educational programs.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact & Action Center -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Contact
+        </div>
+        <h2 class="section-title">Get In <span>Touch</span></h2>
+        <p class="section-desc">
+          Reach out directly via email, phone, or any of my developer profiles below.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        
+        <!-- Left: Direct Info Cards & Redirections -->
+        <div class="contact-info-panel">
+          
+          <!-- Email Card -->
+          <div class="contact-direct-card">
+            <div class="direct-left">
+              <div class="direct-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div class="direct-details">
+                <h4>Email Address</h4>
+                <p class="font-mono">kit28.24bad185@gmail.com</p>
+              </div>
+            </div>
+            <button class="copy-btn" data-copy="kit28.24bad185@gmail.com" aria-label="Copy email address">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span>Copy</span>
+            </button>
+          </div>
+
+          <!-- Phone Card -->
+          <div class="contact-direct-card">
+            <div class="direct-left">
+              <div class="direct-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div class="direct-details">
+                <h4>Mobile Number</h4>
+                <p class="font-mono">+91 8072380017</p>
+              </div>
+            </div>
+            <button class="copy-btn" data-copy="8072380017" aria-label="Copy phone number">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span>Copy</span>
+            </button>
+          </div>
+
+          <!-- Location Card -->
+          <div class="contact-direct-card">
+            <div class="direct-left">
+              <div class="direct-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div class="direct-details">
+                <h4>Location</h4>
+                <p>Tirupur / Coimbatore, Tamil Nadu, India</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Social Redirections Pill Box (4 Resume Links) -->
+          <div class="contact-direct-card contact-social-card">
+            <h4 class="contact-social-heading">
+              Developer Profiles
+            </h4>
+            <div class="social-pills-row">
+              <a href="https://www.linkedin.com/in/yashwanth-s-95532732a" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                <span>LinkedIn</span>
+              </a>
+              <a href="https://github.com/kit2824bad185" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                <span>GitHub</span>
+              </a>
+              <a href="https://leetcode.com/u/YASHWANTH__02S/" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                <span>LeetCode</span>
+              </a>
+              <a href="https://www.codechef.com/users/kit28ada185" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <span>CodeChef</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Interactive Email Compose Form (mailto) -->
+        <div class="contact-form-panel">
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="contact-name" class="form-label">Full Name *</label>
+              <input type="text" id="contact-name" class="form-input" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email" class="form-label">Email Address *</label>
+              <input type="email" id="contact-email" class="form-input" placeholder="Enter your email address" required>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-subject" class="form-label">Subject *</label>
+              <input type="text" id="contact-subject" class="form-input" placeholder="e.g. Internship Opportunity / Project Discussion" required>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message" class="form-label">Message *</label>
+              <textarea id="contact-message" class="form-textarea" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="form-submit-btn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              Send via Email Client
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true">
+    <div class="modal-container" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close-btn" id="modal-close-btn" aria-label="Close project modal">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div id="modal-content-target">
+        <!-- Injected via JavaScript dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" aria-live="polite"></div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h4>Yashwanth S</h4>
+          <p>B.Tech Artificial Intelligence &amp; Data Science &bull; KIT Coimbatore</p>
+        </div>
+        <ul class="footer-nav">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#competitive">Competitive</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 Yashwanth S &bull; Tirupur, Tamil Nadu, India.
+        </div>
+        <button class="back-to-top-btn" id="back-to-top-btn" type="button">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+          Back to Top
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Core JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
